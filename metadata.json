@@ -1,0 +1,6 @@
+{
+  "name": "IZ Onek Alarm",
+  "description": "IZ Onek Alarm — Material You Expressive multi-interval math alarm app designed for heavy sleepers with sequential chain alarms and sum puzzle dismissal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
